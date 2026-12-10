@@ -13,3 +13,6 @@ benchmark.json records the input hash and observed alpha/beta hemoglobin contact
 
 ## Evidence limits
 An alanine-created void supplies geometric information. It supplies neither a bound ligand pose nor a measured cooperativity label. Agreement between predicted poses or persistence in a simulation cannot establish phosphorylation, site specificity, or cellular effect. No Kinome training set, trained weights, validated compounds or synthesis routes are included.
+
+## Reproduce a saved report
+Run `python verify_report.py benchmark.json 4HHB.pdb` or pass your own report and PDB file. It recomputes contacts using the chains and cutoff recorded in the report. Exit code 0 means the coordinate digest and calculated fields match, 1 lists discrepancies, and 2 indicates unreadable or invalid inputs. The check runs locally. It establishes repeatability under the recorded parameters, not independent validation of the algorithm.
