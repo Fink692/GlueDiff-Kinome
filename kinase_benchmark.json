@@ -1,0 +1,31 @@
+{
+  "entry": "1ATP",
+  "chains": [
+    "E",
+    "I"
+  ],
+  "sha256": "5ee1528569a18ad723092ec8b1cd7776af23fd3c5028f0e4074546d4a91e36a2",
+  "comparisons_per_cutoff": 432692,
+  "results": [
+    {
+      "cutoff_angstrom": 3,
+      "atom_contacts": 13,
+      "residue_pairs": 8
+    },
+    {
+      "cutoff_angstrom": 4,
+      "atom_contacts": 166,
+      "residue_pairs": 48
+    },
+    {
+      "cutoff_angstrom": 6,
+      "atom_contacts": 1429,
+      "residue_pairs": 101
+    },
+    {
+      "cutoff_angstrom": 8,
+      "atom_contacts": 4338,
+      "residue_pairs": 225
+    }
+  ]
+}

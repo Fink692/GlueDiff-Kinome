@@ -16,3 +16,6 @@ An alanine-created void supplies geometric information. It supplies neither a bo
 
 ## Reproduce a saved report
 Run `python verify_report.py benchmark.json 4HHB.pdb` or pass your own report and PDB file. It recomputes contacts using the chains and cutoff recorded in the report. Exit code 0 means the coordinate digest and calculated fields match, 1 lists discrepancies, and 2 indicates unreadable or invalid inputs. The check runs locally. It establishes repeatability under the recorded parameters, not independent validation of the algorithm.
+
+## Experimental kinase geometry benchmark
+Download [PDB 1ATP](https://files.rcsb.org/download/1ATP.pdb) and run `python benchmark_kinase.py 1ATP.pdb`. The mouse protein kinase A catalytic subunit (chain E) and inhibitor peptide (chain I) provide an experimental interface. The benchmark compares the grid implementation with exhaustive atom pairs using integer distances in thousandths of an angstrom. It checks exact residue-pair membership and atom-contact counts at four cutoffs. The deposited coordinates and atom inclusion conventions are shared. This tests contact enumeration on this structure. It does not measure phosphorylation or binding affinity.
