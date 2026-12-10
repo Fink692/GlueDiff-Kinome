@@ -1,0 +1,28 @@
+name: Reproduce kinase benchmark
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Fetch deposited coordinates
+        run: curl --fail --silent --show-error --retry 3 https://files.rcsb.org/download/1ATP.pdb -o 1ATP.pdb
+      - name: Recompute and compare full benchmark
+        run: |
+          python benchmark_kinase.py 1ATP.pdb > observed.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          expected = json.loads(Path("kinase_benchmark.json").read_text())
+          observed = json.loads(Path("observed.json").read_text())
+          if observed != expected:
+              raise SystemExit(f"Benchmark differs from committed reference: {observed}")
+          PY

@@ -34,3 +34,5 @@ At 6 angstroms the recorded result is 1,429 atom contacts and 101 residue pairs.
 
 ## PDBx/mmCIF coordinates
 Install the optional parser with `python -m pip install -r requirements-cif.txt`. Pass an uncompressed deposited .cif or .mmcif file to either interface.py or verify_report.py. Use author chain identifiers (auth_asym_id). The reader selects the first listed model and ATOM records with alternate ID "." or "A". Reports hash the original file bytes. A PDB and a CIF can therefore reproduce identical geometry while retaining distinct input digests.
+
+[View the automated 1ATP benchmark runs](https://github.com/Fink692/GlueDiff-Kinome/actions/workflows/benchmark.yml). Each run fetches the deposited coordinates and checks the input digest and all four cutoffs against the committed reference.
