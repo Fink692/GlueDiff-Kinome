@@ -10,9 +10,9 @@ def verify(report, coordinate_file):
     chains = report["chains"]
     cutoff = report["cutoff_angstrom"]
     if not isinstance(chains, list) or len(chains) != 2 or any(
-        not isinstance(chain, str) or len(chain) != 1 for chain in chains
+        not isinstance(chain, str) or not chain for chain in chains
     ):
-        raise ValueError("Expected two single-character PDB chain IDs")
+        raise ValueError("Expected two nonempty chain IDs")
     if type(cutoff) not in (int, float):
         raise ValueError("Expected numeric cutoff_angstrom")
     actual = contacts(coordinate_file, *chains, cutoff)

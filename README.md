@@ -31,3 +31,6 @@ python benchmark_kinase.py 1ATP.pdb
 ```
 
 At 6 angstroms the recorded result is 1,429 atom contacts and 101 residue pairs. For a trial on your own structure, substitute your PDB path and chain IDs in the interface command above. Keep private coordinates local. [Report an independent trial](https://github.com/Fink692/GlueDiff-Kinome/issues/new?template=independent-trial.md), including failures or a case where your current workflow was faster.
+
+## PDBx/mmCIF coordinates
+Install the optional parser with `python -m pip install -r requirements-cif.txt`. Pass an uncompressed deposited .cif or .mmcif file to either interface.py or verify_report.py. Use author chain identifiers (auth_asym_id). The reader selects the first listed model and ATOM records with alternate ID "." or "A". Reports hash the original file bytes. A PDB and a CIF can therefore reproduce identical geometry while retaining distinct input digests.
