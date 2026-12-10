@@ -19,3 +19,15 @@ Run `python verify_report.py benchmark.json 4HHB.pdb` or pass your own report an
 
 ## Experimental kinase geometry benchmark
 Download [PDB 1ATP](https://files.rcsb.org/download/1ATP.pdb) and run `python benchmark_kinase.py 1ATP.pdb`. The mouse protein kinase A catalytic subunit (chain E) and inhibitor peptide (chain I) provide an experimental interface. The benchmark compares the grid implementation with exhaustive atom pairs using integer distances in thousandths of an angstrom. It checks exact residue-pair membership and atom-contact counts at four cutoffs. The deposited coordinates and atom inclusion conventions are shared. This tests contact enumeration on this structure. It does not measure phosphorylation or binding affinity.
+
+## Try the kinase benchmark from a fresh checkout
+With Git, curl, and Python 3 installed, run the following in a terminal. On Windows PowerShell use `curl.exe` for the download.
+
+```sh
+git clone https://github.com/Fink692/GlueDiff-Kinome.git
+cd GlueDiff-Kinome
+curl -fsSL https://files.rcsb.org/download/1ATP.pdb -o 1ATP.pdb
+python benchmark_kinase.py 1ATP.pdb
+```
+
+At 6 angstroms the recorded result is 1,429 atom contacts and 101 residue pairs. For a trial on your own structure, substitute your PDB path and chain IDs in the interface command above. Keep private coordinates local. [Report an independent trial](https://github.com/Fink692/GlueDiff-Kinome/issues/new?template=independent-trial.md), including failures or a case where your current workflow was faster.
