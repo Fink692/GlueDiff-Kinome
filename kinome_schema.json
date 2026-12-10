@@ -1,0 +1,50 @@
+[
+  {
+    "source": "https://alphafold.ebi.ac.uk/api/kinase-annotations/P04637",
+    "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "rows": 39,
+    "response_sha256": "85dedad9cb89e043fc06c2494cd13deedd891b77b0e821742c8b634024f1c298",
+    "fields": [
+      "results[].confidence_classification",
+      "results[].kinases",
+      "results[].kinases[].is_afdb_entry",
+      "results[].kinases[].kinase_accession",
+      "results[].kinases[].kinase_description",
+      "results[].kinases[].kinase_family",
+      "results[].kinases[].kinase_group",
+      "results[].kinases[].kinase_model_entity_id",
+      "results[].kinases[].kinase_name",
+      "results[].kinases[].kinase_taxid",
+      "results[].kinases[].score",
+      "results[].site_prediction_confidence",
+      "results[].substrate_accession",
+      "results[].substrate_description",
+      "results[].unp_residue_name",
+      "results[].unp_residue_number"
+    ]
+  },
+  {
+    "source": "https://alphafold.ebi.ac.uk/api/kinase-annotations/P02340",
+    "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "rows": 20,
+    "response_sha256": "af64a19f606ca70ca682c61209ccd2771e9ddfc316b025e8147bab4134a0611d",
+    "fields": [
+      "results[].confidence_classification",
+      "results[].kinases",
+      "results[].kinases[].is_afdb_entry",
+      "results[].kinases[].kinase_accession",
+      "results[].kinases[].kinase_description",
+      "results[].kinases[].kinase_family",
+      "results[].kinases[].kinase_group",
+      "results[].kinases[].kinase_model_entity_id",
+      "results[].kinases[].kinase_name",
+      "results[].kinases[].kinase_taxid",
+      "results[].kinases[].score",
+      "results[].site_prediction_confidence",
+      "results[].substrate_accession",
+      "results[].substrate_description",
+      "results[].unp_residue_name",
+      "results[].unp_residue_number"
+    ]
+  }
+]
