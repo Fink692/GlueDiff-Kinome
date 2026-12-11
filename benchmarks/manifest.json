@@ -1,0 +1,77 @@
+[
+  {
+    "entry": "2JDI",
+    "component": "ANP",
+    "ligand_instance": [
+      "A",
+      "1511"
+    ],
+    "shard": "benchmarks/2jdi_anp.pt",
+    "index": 0,
+    "shard_sha256": "c4cab08cbf561eb0801f543929f6ef854faf484a1c23725761ce8a9eddf831f6",
+    "coordinate_sha256": "6057da0adee1d14bf0dfc3af59cdf64ec4c6ed8820943b1beb4a4ccb89abeb14",
+    "connectivity_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)NP(=O)(O)O)C(O)C1O",
+    "scaffold": "c1ncc2ncn(C3CCCO3)c2n1",
+    "split": "train"
+  },
+  {
+    "entry": "2JDI",
+    "component": "ANP",
+    "ligand_instance": [
+      "B",
+      "1511"
+    ],
+    "shard": "benchmarks/2jdi_anp.pt",
+    "index": 1,
+    "shard_sha256": "c4cab08cbf561eb0801f543929f6ef854faf484a1c23725761ce8a9eddf831f6",
+    "coordinate_sha256": "6057da0adee1d14bf0dfc3af59cdf64ec4c6ed8820943b1beb4a4ccb89abeb14",
+    "connectivity_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)NP(=O)(O)O)C(O)C1O",
+    "scaffold": "c1ncc2ncn(C3CCCO3)c2n1",
+    "split": "train"
+  },
+  {
+    "entry": "2JDI",
+    "component": "ANP",
+    "ligand_instance": [
+      "C",
+      "1511"
+    ],
+    "shard": "benchmarks/2jdi_anp.pt",
+    "index": 2,
+    "shard_sha256": "c4cab08cbf561eb0801f543929f6ef854faf484a1c23725761ce8a9eddf831f6",
+    "coordinate_sha256": "6057da0adee1d14bf0dfc3af59cdf64ec4c6ed8820943b1beb4a4ccb89abeb14",
+    "connectivity_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)NP(=O)(O)O)C(O)C1O",
+    "scaffold": "c1ncc2ncn(C3CCCO3)c2n1",
+    "split": "train"
+  },
+  {
+    "entry": "2JDI",
+    "component": "ANP",
+    "ligand_instance": [
+      "D",
+      "1480"
+    ],
+    "shard": "benchmarks/2jdi_anp.pt",
+    "index": 3,
+    "shard_sha256": "c4cab08cbf561eb0801f543929f6ef854faf484a1c23725761ce8a9eddf831f6",
+    "coordinate_sha256": "6057da0adee1d14bf0dfc3af59cdf64ec4c6ed8820943b1beb4a4ccb89abeb14",
+    "connectivity_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)NP(=O)(O)O)C(O)C1O",
+    "scaffold": "c1ncc2ncn(C3CCCO3)c2n1",
+    "split": "train"
+  },
+  {
+    "entry": "2JDI",
+    "component": "ANP",
+    "ligand_instance": [
+      "F",
+      "1479"
+    ],
+    "shard": "benchmarks/2jdi_anp.pt",
+    "index": 4,
+    "shard_sha256": "c4cab08cbf561eb0801f543929f6ef854faf484a1c23725761ce8a9eddf831f6",
+    "coordinate_sha256": "6057da0adee1d14bf0dfc3af59cdf64ec4c6ed8820943b1beb4a4ccb89abeb14",
+    "connectivity_smiles": "Nc1ncnc2c1ncn2C1OC(COP(=O)(O)OP(=O)(O)NP(=O)(O)O)C(O)C1O",
+    "scaffold": "c1ncc2ncn(C3CCCO3)c2n1",
+    "split": "train"
+  }
+]
