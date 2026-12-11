@@ -1,0 +1,12 @@
+{
+  "group_count": 0,
+  "reason": "No fold has eligible training and test sites",
+  "scored_by_entry": {
+    "11YO": 24,
+    "13CH": 22
+  },
+  "vina_top1_by_entry": {
+    "11YO": 1.0,
+    "13CH": 1.0
+  }
+}
