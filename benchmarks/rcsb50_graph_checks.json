@@ -1,0 +1,165 @@
+[
+  {
+    "entry": "10ZB",
+    "code": "KOU",
+    "expected": 1,
+    "matched": 1,
+    "extra": 0
+  },
+  {
+    "entry": "10ZB",
+    "code": "THG",
+    "expected": 1,
+    "matched": 1,
+    "extra": 0
+  },
+  {
+    "entry": "11YO",
+    "code": "BCR",
+    "expected": 20,
+    "matched": 20,
+    "extra": 0
+  },
+  {
+    "entry": "11YO",
+    "code": "CLA",
+    "expected": 40,
+    "matched": 40,
+    "extra": 0
+  },
+  {
+    "entry": "11YO",
+    "code": "HEC",
+    "expected": 4,
+    "error": "invalid literal for int() with base 10: '?'"
+  },
+  {
+    "entry": "11YO",
+    "code": "LHG",
+    "expected": 7,
+    "matched": 7,
+    "extra": 0
+  },
+  {
+    "entry": "11YO",
+    "code": "LMG",
+    "expected": 1,
+    "matched": 1,
+    "extra": 0
+  },
+  {
+    "entry": "11YO",
+    "code": "PHO",
+    "expected": 4,
+    "matched": 4,
+    "extra": 0
+  },
+  {
+    "entry": "11YO",
+    "code": "PL9",
+    "expected": 4,
+    "matched": 4,
+    "extra": 0
+  },
+  {
+    "entry": "11YO",
+    "code": "SQD",
+    "expected": 2,
+    "matched": 2,
+    "extra": 0
+  },
+  {
+    "entry": "11YO",
+    "code": "STE",
+    "expected": 4,
+    "matched": 4,
+    "extra": 0
+  },
+  {
+    "entry": "12CL",
+    "code": "HEM",
+    "expected": 2,
+    "error": "invalid literal for int() with base 10: '?'"
+  },
+  {
+    "entry": "12RH",
+    "code": "KDH",
+    "expected": 2,
+    "matched": 2,
+    "extra": 0
+  },
+  {
+    "entry": "13CH",
+    "code": "BCR",
+    "expected": 20,
+    "matched": 20,
+    "extra": 0
+  },
+  {
+    "entry": "13CH",
+    "code": "CLA",
+    "expected": 39,
+    "matched": 39,
+    "extra": 0
+  },
+  {
+    "entry": "13CH",
+    "code": "HEC",
+    "expected": 2,
+    "error": "invalid literal for int() with base 10: '?'"
+  },
+  {
+    "entry": "13CH",
+    "code": "HEM",
+    "expected": 2,
+    "error": "invalid literal for int() with base 10: '?'"
+  },
+  {
+    "entry": "13CH",
+    "code": "LHG",
+    "expected": 7,
+    "matched": 7,
+    "extra": 0
+  },
+  {
+    "entry": "13CH",
+    "code": "LMG",
+    "expected": 1,
+    "matched": 1,
+    "extra": 0
+  },
+  {
+    "entry": "13CH",
+    "code": "OEX",
+    "expected": 2,
+    "error": "invalid literal for int() with base 10: '?'"
+  },
+  {
+    "entry": "13CH",
+    "code": "PHO",
+    "expected": 4,
+    "matched": 4,
+    "extra": 0
+  },
+  {
+    "entry": "13CH",
+    "code": "PL9",
+    "expected": 4,
+    "matched": 4,
+    "extra": 0
+  },
+  {
+    "entry": "13CH",
+    "code": "SQD",
+    "expected": 3,
+    "matched": 3,
+    "extra": 0
+  },
+  {
+    "entry": "13CH",
+    "code": "STE",
+    "expected": 6,
+    "matched": 6,
+    "extra": 0
+  }
+]

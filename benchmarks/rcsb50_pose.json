@@ -8,7 +8,6 @@
     ],
     [
       "11YO",
-      "12CL",
       "13CH"
     ]
   ],
@@ -36,38 +35,24 @@
     {
       "held_out": [
         "11YO",
-        "12CL",
         "13CH"
       ],
       "entry": "11YO",
-      "sites": 86,
-      "geometry_contact_fraction": 0.2810077519379845,
-      "clash_fraction": 0.8420542635658915,
-      "fitted_geometry": 0.8682170542635659
+      "sites": 82,
+      "geometry_contact_fraction": 0.2764227642276423,
+      "clash_fraction": 0.8384146341463414,
+      "fitted_geometry": 0.8638211382113821
     },
     {
       "held_out": [
         "11YO",
-        "12CL",
-        "13CH"
-      ],
-      "entry": "12CL",
-      "sites": 2,
-      "geometry_contact_fraction": 0.375,
-      "clash_fraction": 1.0,
-      "fitted_geometry": 1.0
-    },
-    {
-      "held_out": [
-        "11YO",
-        "12CL",
         "13CH"
       ],
       "entry": "13CH",
-      "sites": 90,
-      "geometry_contact_fraction": 0.25555555555555554,
-      "clash_fraction": 0.8333333333333334,
-      "fitted_geometry": 0.8537037037037037
+      "sites": 84,
+      "geometry_contact_fraction": 0.251984126984127,
+      "clash_fraction": 0.8263888888888888,
+      "fitted_geometry": 0.8452380952380952
     }
   ]
 }

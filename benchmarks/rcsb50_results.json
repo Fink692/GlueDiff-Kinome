@@ -48869,22 +48869,7 @@
         "chain": "F",
         "residue": "101",
         "code": "HEC",
-        "status": "retained",
-        "contacts": [
-          [
-            "E",
-            "5"
-          ],
-          [
-            "F",
-            "6"
-          ],
-          [
-            "R",
-            "14"
-          ]
-        ],
-        "scaffold": "C1=CC2=[N]3->[Fe]45<-[N]6=C(C=CC6=Cc6ccc([n]64)C=C13)C=c1ccc([n]15)=C2"
+        "status": "unknown_CCD_charge"
       },
       {
         "chain": "H",
@@ -49015,18 +49000,7 @@
         "chain": "V",
         "residue": "201",
         "code": "HEC",
-        "status": "retained",
-        "contacts": [
-          [
-            "C",
-            "3"
-          ],
-          [
-            "V",
-            "17"
-          ]
-        ],
-        "scaffold": "C1=CC2=[N]3->[Fe]45<-[N]6=C(C=CC6=Cc6ccc([n]64)C=C13)C=c1ccc([n]15)=C2"
+        "status": "unknown_CCD_charge"
       },
       {
         "chain": "X",
@@ -50077,22 +50051,7 @@
         "chain": "f",
         "residue": "101",
         "code": "HEC",
-        "status": "retained",
-        "contacts": [
-          [
-            "e",
-            "5"
-          ],
-          [
-            "f",
-            "6"
-          ],
-          [
-            "r",
-            "14"
-          ]
-        ],
-        "scaffold": "C1=CC2=[N]3->[Fe]45<-[N]6=C(C=CC6=Cc6ccc([n]64)C=C13)C=c1ccc([n]15)=C2"
+        "status": "unknown_CCD_charge"
       },
       {
         "chain": "f",
@@ -50280,18 +50239,7 @@
         "chain": "v",
         "residue": "201",
         "code": "HEC",
-        "status": "retained",
-        "contacts": [
-          [
-            "c",
-            "3"
-          ],
-          [
-            "v",
-            "17"
-          ]
-        ],
-        "scaffold": "C1=CC2=[N]3->[Fe]45<-[N]6=C(C=CC6=Cc6ccc([n]64)C=C13)C=c1ccc([n]15)=C2"
+        "status": "unknown_CCD_charge"
       },
       {
         "chain": "x",
@@ -63132,18 +63080,7 @@
         "chain": "A",
         "residue": "802",
         "code": "HEM",
-        "status": "retained",
-        "contacts": [
-          [
-            "A",
-            "1"
-          ],
-          [
-            "C",
-            "2"
-          ]
-        ],
-        "scaffold": "C1=Cc2cc3ccc4cc5[n]6->[Fe]7(<-[n]2c1cc1ccc(cc6C=C5)[n-]->71)<-[n-]34"
+        "status": "unknown_CCD_charge"
       },
       {
         "chain": "A",
@@ -63275,18 +63212,7 @@
         "chain": "B",
         "residue": "807",
         "code": "HEM",
-        "status": "retained",
-        "contacts": [
-          [
-            "B",
-            "1"
-          ],
-          [
-            "D",
-            "2"
-          ]
-        ],
-        "scaffold": "C1=Cc2cc3ccc4cc5[n]6->[Fe]7(<-[n]2c1cc1ccc(cc6C=C5)[n-]->71)<-[n-]34"
+        "status": "unknown_CCD_charge"
       },
       {
         "chain": "B",
@@ -87782,18 +87708,7 @@
         "chain": "A",
         "residue": "601",
         "code": "OEX",
-        "status": "retained",
-        "contacts": [
-          [
-            "A",
-            "1"
-          ],
-          [
-            "C",
-            "3"
-          ]
-        ],
-        "scaffold": "[O]1[Mn][O][Mn]1.[O]1[Mn][O][Mn]1"
+        "status": "unknown_CCD_charge"
       },
       {
         "chain": "A",
@@ -88823,22 +88738,7 @@
         "chain": "F",
         "residue": "101",
         "code": "HEM",
-        "status": "retained",
-        "contacts": [
-          [
-            "E",
-            "5"
-          ],
-          [
-            "F",
-            "6"
-          ],
-          [
-            "R",
-            "20"
-          ]
-        ],
-        "scaffold": "C1=Cc2cc3ccc4cc5[n]6->[Fe]7(<-[n]2c1cc1ccc(cc6C=C5)[n-]->71)<-[n-]34"
+        "status": "unknown_CCD_charge"
       },
       {
         "chain": "F",
@@ -89015,18 +88915,7 @@
         "chain": "V",
         "residue": "201",
         "code": "HEC",
-        "status": "retained",
-        "contacts": [
-          [
-            "C",
-            "3"
-          ],
-          [
-            "V",
-            "16"
-          ]
-        ],
-        "scaffold": "C1=CC2=[N]3->[Fe]45<-[N]6=C(C=CC6=Cc6ccc([n]64)C=C13)C=c1ccc([n]15)=C2"
+        "status": "unknown_CCD_charge"
       },
       {
         "chain": "X",
@@ -89076,18 +88965,7 @@
         "chain": "a",
         "residue": "601",
         "code": "OEX",
-        "status": "retained",
-        "contacts": [
-          [
-            "a",
-            "1"
-          ],
-          [
-            "c",
-            "3"
-          ]
-        ],
-        "scaffold": "[O]1[Mn][O][Mn]1.[O]1[Mn][O][Mn]1"
+        "status": "unknown_CCD_charge"
       },
       {
         "chain": "a",
@@ -90089,22 +89967,7 @@
         "chain": "e",
         "residue": "102",
         "code": "HEM",
-        "status": "retained",
-        "contacts": [
-          [
-            "e",
-            "5"
-          ],
-          [
-            "f",
-            "6"
-          ],
-          [
-            "r",
-            "20"
-          ]
-        ],
-        "scaffold": "C1=Cc2cc3ccc4cc5[n]6->[Fe]7(<-[n]2c1cc1ccc(cc6C=C5)[n-]->71)<-[n-]34"
+        "status": "unknown_CCD_charge"
       },
       {
         "chain": "e",
@@ -90348,18 +90211,7 @@
         "chain": "v",
         "residue": "201",
         "code": "HEC",
-        "status": "retained",
-        "contacts": [
-          [
-            "c",
-            "3"
-          ],
-          [
-            "v",
-            "16"
-          ]
-        ],
-        "scaffold": "C1=CC2=[N]3->[Fe]45<-[N]6=C(C=CC6=Cc6ccc([n]64)C=C13)C=c1ccc([n]15)=C2"
+        "status": "unknown_CCD_charge"
       },
       {
         "chain": "x",

@@ -39,12 +39,15 @@ def dictionary(code, cache):
     block = gemmi.cif.read_string(raw).sole_block()
     names = {gemmi.cif.as_string(name) for name, element in
              block.find("_chem_comp_atom.", ["atom_id", "type_symbol"]) if element not in {"H","D"}}
+    known_charges = all(gemmi.cif.as_string(charge).lstrip("+-").isdigit()
+                        for element,charge in block.find("_chem_comp_atom.", ["type_symbol","charge"])
+                        if element not in {"H","D"})
     for kind, value in block.find("_pdbx_chem_comp_descriptor.", ["type","descriptor"]):
         if kind.startswith("SMILES"):
             mol = Chem.MolFromSmiles(gemmi.cif.as_string(value))
             if mol:
-                return names, MurckoScaffold.MurckoScaffoldSmiles(mol=mol) or "<acyclic>"
-    return names, None
+                return names, MurckoScaffold.MurckoScaffoldSmiles(mol=mol) or "<acyclic>", known_charges
+    return names, None, known_charges
 
 
 def assess(entry, cache):
@@ -80,7 +83,7 @@ def assess(entry, cache):
         if any(a.altloc!="\0" for a in atoms) or len({a.name for a in atoms})!=len(atoms):
             row["status"]="ambiguous_ligand"
             continue
-        names,scaffold = dictionary(res.name,cache)
+        names,scaffold,known_charges = dictionary(res.name,cache)
         if not 10<=len(names)<=65:
             row["status"]="component_size"
             continue
@@ -94,6 +97,9 @@ def assess(entry, cache):
         contacts=[list(key) for key,tree in trees.items() if tree.query(xyz)[0].min()<=5]
         if len({e for _,e in contacts})<2:
             row["status"]="insufficient_distinct_entities"
+            continue
+        if not known_charges:
+            row["status"]="unknown_CCD_charge"
             continue
         row.update(status="retained",contacts=contacts,scaffold=scaffold)
     return dict(out,status="assessed")
