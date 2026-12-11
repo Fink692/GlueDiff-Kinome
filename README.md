@@ -39,3 +39,15 @@ Install the optional parser with `python -m pip install -r requirements-cif.txt`
 
 ## Compare coordinate revisions
 Run `python compare_interfaces.py before.pdb after.pdb A B --cutoff 6` to list gained and lost residue pairs, retained pair count, both atom-contact totals, and both coordinate hashes. Inputs can also be mmCIF with the optional parser. Use structures with corresponding author chain IDs and residue numbering. The comparison uses residue names, numbers and insertion codes directly. A renumbered residue or one missing from a deposited model can therefore appear as a changed contact.
+
+## Frozen 50-entry retrospective pose pilot
+The exact RCSB query and ordered IDs are in `benchmarks/rcsb50.json`. The cohort uses the first page of API results. It is a convenience sample. To repeat the run, install Gemmi, SciPy, RDKit, PyTorch, NumPy, Biopython and scikit-learn. Run:
+
+```sh
+python retrospective_pilot.py path/to/coordinate-cache
+python retrospective_pose.py path/to/coordinate-cache
+```
+
+The pilot excludes entries with any human or unresolved protein source, then evaluates single deposited ligand instances against distinct protein entities in the first asymmetric-unit model. It records the first applicable exclusion for each instance, including incomplete CCD heavy-atom coverage and ambiguous ligand conformers. The two-chain criterion is geometric and can include crystal-packing contacts. The generalized `pocket_extractor.extract_reference(cif, dictionary)` takes a local coordinate file and the corresponding CCD CIF.
+
+The pose test holds out connected entry groups sharing a Murcko scaffold or a protein sequence with at least 30% identity over at least 80% of the longer sequence. Each ligand has six rigid translations of 2 angstroms along Cartesian axes. The logistic regression uses clash fraction, four-angstrom contact fraction, mean capped nearest distance and minimum per-chain five-angstrom contact fraction. The comparator uses four-angstrom contact fraction alone. Each fold fits on other groups only. This measures discrimination of these artificial translations in fixed coordinates; it does not estimate affinity or performance on realistic docking decoys.

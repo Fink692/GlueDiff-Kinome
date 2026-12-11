@@ -1,0 +1,68 @@
+{
+  "groups": [
+    [
+      "10ZB"
+    ],
+    [
+      "12RH"
+    ],
+    [
+      "11YO",
+      "12CL",
+      "13CH"
+    ]
+  ],
+  "folds": [
+    {
+      "held_out": [
+        "10ZB"
+      ],
+      "entry": "10ZB",
+      "sites": 2,
+      "geometry_contact_fraction": 0.5416666666666666,
+      "fitted_geometry": 1.0
+    },
+    {
+      "held_out": [
+        "12RH"
+      ],
+      "entry": "12RH",
+      "sites": 2,
+      "geometry_contact_fraction": 0.5416666666666666,
+      "fitted_geometry": 1.0
+    },
+    {
+      "held_out": [
+        "11YO",
+        "12CL",
+        "13CH"
+      ],
+      "entry": "11YO",
+      "sites": 86,
+      "geometry_contact_fraction": 0.2810077519379845,
+      "fitted_geometry": 0.8682170542635659
+    },
+    {
+      "held_out": [
+        "11YO",
+        "12CL",
+        "13CH"
+      ],
+      "entry": "12CL",
+      "sites": 2,
+      "geometry_contact_fraction": 0.375,
+      "fitted_geometry": 1.0
+    },
+    {
+      "held_out": [
+        "11YO",
+        "12CL",
+        "13CH"
+      ],
+      "entry": "13CH",
+      "sites": 90,
+      "geometry_contact_fraction": 0.25555555555555554,
+      "fitted_geometry": 0.8537037037037037
+    }
+  ]
+}
