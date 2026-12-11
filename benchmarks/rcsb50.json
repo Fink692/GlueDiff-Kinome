@@ -1,0 +1,107 @@
+{
+  "endpoint": "https://search.rcsb.org/rcsbsearch/v2/query",
+  "query": {
+    "query": {
+      "type": "group",
+      "logical_operator": "and",
+      "nodes": [
+        {
+          "type": "terminal",
+          "service": "text",
+          "parameters": {
+            "attribute": "exptl.method",
+            "operator": "exact_match",
+            "value": "X-RAY DIFFRACTION"
+          }
+        },
+        {
+          "type": "terminal",
+          "service": "text",
+          "parameters": {
+            "attribute": "rcsb_entry_info.resolution_combined",
+            "operator": "less_or_equal",
+            "value": 2.5
+          }
+        },
+        {
+          "type": "terminal",
+          "service": "text",
+          "parameters": {
+            "attribute": "rcsb_entry_info.polymer_entity_count_protein",
+            "operator": "greater_or_equal",
+            "value": 2
+          }
+        },
+        {
+          "type": "terminal",
+          "service": "text",
+          "parameters": {
+            "attribute": "rcsb_entry_info.nonpolymer_entity_count",
+            "operator": "greater_or_equal",
+            "value": 1
+          }
+        }
+      ]
+    },
+    "return_type": "entry",
+    "request_options": {
+      "paginate": {
+        "start": 0,
+        "rows": 50
+      }
+    }
+  },
+  "ids": [
+    "10BT",
+    "10CY",
+    "10JU",
+    "10KU",
+    "10LG",
+    "10LZ",
+    "10PX",
+    "10SB",
+    "10ZB",
+    "11CM",
+    "11GH",
+    "11GV",
+    "11GY",
+    "11KR",
+    "11LJ",
+    "11RI",
+    "11RJ",
+    "11RK",
+    "11SE",
+    "11SF",
+    "11SH",
+    "11SI",
+    "11SJ",
+    "11VG",
+    "11XW",
+    "11YH",
+    "11YO",
+    "11ZU",
+    "12AJ",
+    "12CL",
+    "12CW",
+    "12CX",
+    "12CY",
+    "12EM",
+    "12GR",
+    "12IT",
+    "12KF",
+    "12KW",
+    "12KY",
+    "12PG",
+    "12QA",
+    "12QB",
+    "12QD",
+    "12RH",
+    "12RM",
+    "12YU",
+    "12ZJ",
+    "13CH",
+    "13DS",
+    "13DT"
+  ],
+  "total_at_freeze": 19525
+}
