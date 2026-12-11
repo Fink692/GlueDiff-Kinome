@@ -112,9 +112,9 @@ def collect(entry, rows, cache, exe, tmp):
         if record["rscc"] is None or record["rscc"]<0.8:
             record["status"]="low_or_missing_RSCC"
             continue
-        res=next(r for r in model[site[0]] if str(r.seqid)==site[1] and r.name==site[2])
+        res=next(r for chain in model if chain.name==site[0] for r in chain if str(r.seqid)==site[1] and r.name==site[2])
         contacts=sorted(row["contacts"])
-        parts=[[r for r in model[ch] if r.entity_id==e] for ch,e in contacts]
+        parts=[[r for chain in model if chain.name==ch for r in chain if r.entity_id==e] for ch,e in contacts]
         if not any({res.subchain}|{r.subchain for part in parts for r in part} <= assembly for assembly in assemblies):
             record["status"]="assembly_unverified"
             continue
