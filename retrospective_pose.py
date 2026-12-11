@@ -96,7 +96,8 @@ def run(root, cache):
                 delta=v[:,0,None]-v[:,1:]
                 return float(((delta>0)+0.5*(delta==0)).mean())
             folds.append(dict(held_out=sorted(group),entry=e,sites=len(x),
-                              geometry_contact_fraction=success(x[:,:,1]), fitted_geometry=success(scores)))
+                              geometry_contact_fraction=success(x[:,:,1]), clash_fraction=success(-x[:,:,0]),
+                              fitted_geometry=success(scores)))
     return dict(groups=[sorted(g) for g in groups],folds=folds)
 
 

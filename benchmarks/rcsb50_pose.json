@@ -20,6 +20,7 @@
       "entry": "10ZB",
       "sites": 2,
       "geometry_contact_fraction": 0.5416666666666666,
+      "clash_fraction": 1.0,
       "fitted_geometry": 1.0
     },
     {
@@ -29,6 +30,7 @@
       "entry": "12RH",
       "sites": 2,
       "geometry_contact_fraction": 0.5416666666666666,
+      "clash_fraction": 0.9166666666666666,
       "fitted_geometry": 1.0
     },
     {
@@ -40,6 +42,7 @@
       "entry": "11YO",
       "sites": 86,
       "geometry_contact_fraction": 0.2810077519379845,
+      "clash_fraction": 0.8420542635658915,
       "fitted_geometry": 0.8682170542635659
     },
     {
@@ -51,6 +54,7 @@
       "entry": "12CL",
       "sites": 2,
       "geometry_contact_fraction": 0.375,
+      "clash_fraction": 1.0,
       "fitted_geometry": 1.0
     },
     {
@@ -62,6 +66,7 @@
       "entry": "13CH",
       "sites": 90,
       "geometry_contact_fraction": 0.25555555555555554,
+      "clash_fraction": 0.8333333333333334,
       "fitted_geometry": 0.8537037037037037
     }
   ]
