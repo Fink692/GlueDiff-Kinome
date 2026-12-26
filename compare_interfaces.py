@@ -1,4 +1,5 @@
 """Compare residue contacts in two coordinate revisions with shared author numbering."""
+
 import argparse
 import json
 

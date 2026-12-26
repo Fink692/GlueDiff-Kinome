@@ -1,4 +1,5 @@
 """Audit the public Kinome annotations response without retaining prediction values."""
+
 import argparse
 import hashlib
 import json
@@ -15,8 +16,9 @@ def audit(accession):
     payload = json.loads(raw)
     rows = payload["results"]
     if not isinstance(rows, list):
-        raise ValueError("Unsupported results schema")
+        raise TypeError("Unsupported results schema")
     paths = set()
+
     def inspect(value, path):
         if isinstance(value, dict):
             for key, child in value.items():
@@ -25,9 +27,15 @@ def audit(accession):
         elif isinstance(value, list):
             for child in value:
                 inspect(child, path + "[]")
+
     inspect(rows, "results")
-    return dict(source=url, license=payload["license"]["url"], rows=len(rows),
-                response_sha256=hashlib.sha256(raw).hexdigest(), fields=sorted(paths))
+    return {
+        "source": url,
+        "license": payload["license"]["url"],
+        "rows": len(rows),
+        "response_sha256": hashlib.sha256(raw).hexdigest(),
+        "fields": sorted(paths),
+    }
 
 
 if __name__ == "__main__":

@@ -8,6 +8,20 @@ python interface.py 4HHB.pdb A B > result.json
 ```
 benchmark.json records the input hash and observed alpha/beta hemoglobin contacts. This experimental structure exercises geometry only. The tool reads the first PDB model, ATOM records, alternate locations blank/A, and explicit heavy elements. Chain order determines the order in each residue pair. Distances use deposited coordinates without symmetry expansion. A contact count measures proximity only.
 
+## Check a saved checkout offline
+
+Run `python verify_frozen.py` with Python 3.10 or later. The
+[read-only verifier](verify_frozen.py) compares 15 saved files with the byte
+counts and SHA-256 digests from Git revision `3e2109f`. It treats the binary
+as opaque bytes and converts CRLF to LF for text, including checkouts with
+mixed line endings. It requires no optional libraries or network access.
+Matching a local inventory checks file integrity only. It cannot establish
+the origin of a file, reproduce a score or validate a model.
+
+With pytest installed, run `python -m pytest -q tests` for the
+[offline regression tests](tests/test_frozen.py). They exercise the
+inventory, truncated and substituted files, unsafe paths and CLI failures.
+
 ## Kinome data audit
 [EMBL-EBI release](https://www.embl.org/news/science-technology/alphafold-database-to-integrate-kinase-data/) describes kinase-site annotations. A ranked pair needs independent coordinate provenance before use in a 3D dataset. Site trust describes a site ranking. Pair-specific structural confidence requires its own evidence. The proposed filtered corpus size is unverified. [AFDB downloads and licensing](https://www.alphafold.ebi.ac.uk/download) specify CC BY-NC 4.0 for Kinome data.
 
