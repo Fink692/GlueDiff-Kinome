@@ -1,3 +1,5 @@
+> **STATUS: ON ICE / FROZEN** — Preserved intact, paused while focusing on AgriStress Core, wafer-cert, and Hartarsky-Conjecture-Lean4.
+
 # GlueDiff-Kinome
 Structural evidence and interface analysis milestone.
 
